@@ -1,0 +1,5 @@
+pandas
+scikit-learn
+joblib
+pytest
+anthropic   # optional: only for LLM_PROVIDER = "anthropic" (the default is the free local LLM via Ollama)
